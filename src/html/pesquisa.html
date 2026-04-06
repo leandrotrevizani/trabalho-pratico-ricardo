@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa de Frutas</title>
+</head>
+
+<body>
+    <form action="" id="form" method="get">
+        <label for="nome" id="userNome">Nome:</label>
+        <input type="text" id="nome" name="nome" required><br>
+
+        <label for="endereco" id="userEndereco">Endereço:</label>
+        <input type="text" id="endereco" name="endereco" required><br>
+
+        <label for="email" id="userEmail">Email:</label>
+        <input type="email" id="email" name="email" required><br>
+
+        <fieldset>
+            <legend>Quantas porções diárias de frutas você consome?</legend>
+
+            <input type="radio" name="qtdPorcoesDiarias" id="qtd1" value="1" checked>
+            <label for="qtd1">1</label>
+
+            <input type="radio" name="qtdPorcoesDiarias" id="qtd2" value="2">
+            <label for="qtd2">2</label>
+
+            <input type="radio" name="qtdPorcoesDiarias" id="qtd3" value="3">
+            <label for="qtd3">3</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Quais são suas frutas preferidas?</legend>
+
+            <label><input type="checkbox" name="frutasPreferidas" value="banana"> Banana</label><br>
+            <label><input type="checkbox" name="frutasPreferidas" value="maça"> Maçã</label><br>
+            <label><input type="checkbox" name="frutasPreferidas" value="laranja"> Laranja</label><br>
+            <label><input type="checkbox" name="frutasPreferidas" value="uva"> Uva</label><br>
+            <label><input type="checkbox" name="frutasPreferidas" value="abacaxi"> Abacaxi</label><br>
+        </fieldset>
+
+        <label for="querPromocoes" id="querPromocoes">Deseja receber promoções?</label>
+        <input type="checkbox" name="querPromocoes" id="querPromocoes" value="true"><br>
+
+    </form>
+
+    <button type="submit">Enviar</button>
+
+    <script type="module" src="../javascript/pesquisa.js"></script>
+</body>
+
+</html>
