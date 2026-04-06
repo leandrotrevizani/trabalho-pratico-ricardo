@@ -12,5 +12,13 @@
   "type": "commonjs",
   "devDependencies": {
     "typescript": "^6.0.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leandrotrevizani/trabalho-pratico-ricardo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leandrotrevizani/trabalho-pratico-ricardo/issues"
+  },
+  "homepage": "https://github.com/leandrotrevizani/trabalho-pratico-ricardo#readme"
 }
